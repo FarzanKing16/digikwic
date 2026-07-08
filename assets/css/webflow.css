@@ -23,34 +23,54 @@ background-image: none !important;
 opacity: 1 !important;
 }
 :root{
-  --primary-color: #F47A20;
+  --primary-color: #00adb5;
 }
 
 /* Buttons */
 .w-button,
 button,
 input[type="submit"]{
-  background-color:#F47A20 !important;
+  background-color:#00adb5 !important;
 }
 
 /* Links & active states */
 a:hover,
 .w-dropdown-link.w--current{
-  color:#F47A20 !important;
+  color:#00adb5 !important;
 }
 
 /* Inputs */
 .w-input:focus,
 .w-select:focus{
-  border-color:#F47A20 !important;
+  border-color:#00adb5 !important;
 }
 
 /* Selection / highlights */
 mark{
-  background:#F47A20 !important;
+  background:#00adb5 !important;
 }
 
 /* Any remaining blue accents */
 *[style*="#00ADB5"]{
-  color:#F47A20 !important;
+  color:#00adb5 !important;
 }
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.site-wrapper,
+.infinity-carousel-container {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+  .w-webflow-badge,
+  [data-w-badge],
+  a[href*="webflow.com"] {
+    display: none !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+  }
